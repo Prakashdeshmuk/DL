@@ -1,0 +1,21 @@
+# Ignore dataset folders
+dataset/
+data/
+images/
+img/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+
+# Ignore model weights/checkpoints
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.csv
+
+# Ignore temporary files
+__pycache__/
+*.pyc
